@@ -1,0 +1,1936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Samreen ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#08040a;
+    color:#fff;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+::selection{
+    background:#ff4f81;
+    color:white;
+}
+
+/* =========================
+   LOADING SCREEN
+========================= */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:#08040a;
+    z-index:99999;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    transition:1s ease;
+}
+
+.loader-heart{
+    font-size:70px;
+    animation:heartbeat 1s infinite;
+}
+
+.loader-text{
+    margin-top:20px;
+    font-family:'Great Vibes',cursive;
+    font-size:35px;
+    color:#ff7b9f;
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1);}
+    25%{transform:scale(1.2);}
+    40%{transform:scale(1);}
+    60%{transform:scale(1.15);}
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.background-glow{
+    position:fixed;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:rgba(255,48,104,.12);
+    filter:blur(120px);
+    pointer-events:none;
+    z-index:-2;
+}
+
+.glow1{
+    top:-200px;
+    left:-200px;
+}
+
+.glow2{
+    right:-200px;
+    bottom:-200px;
+    background:rgba(145,46,255,.10);
+}
+
+#particles{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:1;
+}
+
+.particle{
+    position:absolute;
+    color:#ff6f98;
+    opacity:.5;
+    animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(110vh) rotate(0deg);
+        opacity:0;
+    }
+    15%{opacity:.5;}
+    85%{opacity:.5;}
+    to{
+        transform:translateY(-10vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* =========================
+   MUSIC
+========================= */
+
+.music-btn{
+    position:fixed;
+    right:20px;
+    top:20px;
+    z-index:1000;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.2);
+    background:rgba(20,10,20,.7);
+    backdrop-filter:blur(10px);
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.music-btn:hover{
+    transform:scale(1.1);
+    background:#ff3970;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+    position:relative;
+    background:
+        radial-gradient(circle at center,rgba(255,38,92,.13),transparent 45%),
+        linear-gradient(180deg,#08040a,#120610);
+}
+
+.hero-content{
+    max-width:950px;
+    animation:heroAppear 2s ease;
+}
+
+.small-title{
+    color:#ff7599;
+    letter-spacing:6px;
+    text-transform:uppercase;
+    font-size:12px;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:clamp(70px,13vw,160px);
+    font-weight:400;
+    color:#fff;
+    text-shadow:
+        0 0 20px rgba(255,83,130,.4),
+        0 0 70px rgba(255,30,100,.2);
+}
+
+.hero h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(24px,4vw,44px);
+    font-weight:400;
+    color:#e8cdd7;
+    margin-top:-10px;
+}
+
+.hero-description{
+    max-width:650px;
+    margin:30px auto;
+    color:#bfaeb6;
+    line-height:1.9;
+    font-size:15px;
+}
+
+.scroll-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:15px 30px;
+    border:1px solid rgba(255,112,150,.5);
+    border-radius:50px;
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.scroll-btn:hover{
+    background:#ff3d70;
+    border-color:#ff3d70;
+    transform:translateY(-3px);
+}
+
+@keyframes heroAppear{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    padding:120px 20px;
+    position:relative;
+}
+
+.container{
+    width:min(1050px,92%);
+    margin:auto;
+}
+
+.section-label{
+    color:#ff6f98;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    font-size:11px;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-family:'Cormorant Garamond',serif;
+    text-align:center;
+    font-size:clamp(42px,6vw,70px);
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.section-text{
+    max-width:720px;
+    margin:0 auto 60px;
+    text-align:center;
+    color:#bcaeb5;
+    line-height:1.9;
+}
+
+/* =========================
+   FIRST SIGHT
+========================= */
+
+.first-sight{
+    background:linear-gradient(180deg,#120610,#0a050b);
+}
+
+.memory-card{
+    max-width:850px;
+    margin:auto;
+    padding:60px;
+    border-radius:30px;
+    border:1px solid rgba(255,255,255,.08);
+    background:rgba(255,255,255,.025);
+    backdrop-filter:blur(15px);
+    box-shadow:0 30px 80px rgba(0,0,0,.4);
+}
+
+.memory-card p{
+    color:#d3c4ca;
+    line-height:2;
+    font-size:17px;
+    text-align:center;
+}
+
+.highlight{
+    color:#ff779d;
+    font-weight:500;
+}
+
+/* =========================
+   DRESS MEMORY
+========================= */
+
+.dress-memory{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.fake-photo{
+    min-height:500px;
+    border-radius:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+    background:
+        linear-gradient(135deg,rgba(255,41,92,.28),rgba(90,10,40,.4)),
+        radial-gradient(circle at 50% 30%,#602030,#13060c);
+    border:1px solid rgba(255,100,140,.2);
+    box-shadow:0 30px 80px rgba(0,0,0,.5);
+    position:relative;
+    overflow:hidden;
+}
+
+.fake-photo::before{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:400px;
+    border-radius:50%;
+    background:rgba(255,255,255,.04);
+    filter:blur(20px);
+}
+
+.photo-caption{
+    position:relative;
+    z-index:2;
+    font-family:'Great Vibes',cursive;
+    font-size:45px;
+    color:#ffd4df;
+}
+
+.dress-text h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:50px;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+.dress-text p{
+    color:#c7b9c0;
+    line-height:2;
+    margin-bottom:20px;
+}
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    bottom:0;
+    width:1px;
+    background:linear-gradient(transparent,#ff537f,transparent);
+}
+
+.timeline-item{
+    width:50%;
+    padding:30px 50px;
+    position:relative;
+}
+
+.timeline-item:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.timeline-item:nth-child(even){
+    left:50%;
+}
+
+.timeline-dot{
+    position:absolute;
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    background:#ff4d7d;
+    box-shadow:0 0 20px #ff4d7d;
+    top:45px;
+}
+
+.timeline-item:nth-child(odd) .timeline-dot{
+    right:-7px;
+}
+
+.timeline-item:nth-child(even) .timeline-dot{
+    left:-7px;
+}
+
+.timeline-year{
+    color:#ff7297;
+    font-size:12px;
+    letter-spacing:3px;
+    margin-bottom:8px;
+}
+
+.timeline-item h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.timeline-item p{
+    color:#aFA0A8;
+    line-height:1.8;
+}
+
+/* =========================
+   PEN SECTION
+========================= */
+
+.pen-section{
+    text-align:center;
+    background:
+        radial-gradient(circle at center,rgba(255,57,112,.08),transparent 50%);
+}
+
+.pen{
+    margin:50px auto;
+    width:320px;
+    height:25px;
+    border-radius:20px;
+    background:linear-gradient(90deg,#202020,#dedede,#292929);
+    transform:rotate(-15deg);
+    box-shadow:0 10px 30px rgba(0,0,0,.5);
+    position:relative;
+}
+
+.pen::after{
+    content:"";
+    position:absolute;
+    right:-35px;
+    top:3px;
+    border-left:40px solid #ddd;
+    border-top:10px solid transparent;
+    border-bottom:10px solid transparent;
+}
+
+.pen-name{
+    font-family:'Great Vibes',cursive;
+    font-size:70px;
+    color:#ff7298;
+    margin-top:20px;
+    text-shadow:0 0 30px rgba(255,60,110,.3);
+}
+
+/* =========================
+   HOSTEL
+========================= */
+
+.hostel{
+    background:#07050a;
+}
+
+.hostel-box{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    padding:70px 40px;
+    border-radius:30px;
+    background:linear-gradient(145deg,rgba(255,255,255,.03),rgba(255,255,255,.01));
+    border:1px solid rgba(255,255,255,.06);
+}
+
+.hostel-box .big{
+    font-family:'Cormorant Garamond',serif;
+    font-size:35px;
+    color:#eee;
+    line-height:1.6;
+}
+
+.hostel-box p{
+    color:#a99da3;
+    line-height:2;
+    margin-top:25px;
+}
+
+/* =========================
+   BIKE MEMORY
+========================= */
+
+.bike{
+    text-align:center;
+}
+
+.bike-icon{
+    font-size:100px;
+    margin:40px 0;
+    filter:drop-shadow(0 0 20px rgba(255,60,110,.3));
+}
+
+.memory-quote{
+    font-family:'Cormorant Garamond',serif;
+    font-size:32px;
+    color:#e9d7df;
+    max-width:750px;
+    margin:auto;
+    line-height:1.6;
+}
+
+/* =========================
+   HEARTBREAK
+========================= */
+
+.heartbreak{
+    background:
+        radial-gradient(circle at center,rgba(70,0,20,.4),#08040a 60%);
+    text-align:center;
+}
+
+.broken-heart{
+    font-size:100px;
+    filter:grayscale(.2);
+    margin:30px;
+    animation:slowPulse 3s infinite;
+}
+
+@keyframes slowPulse{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+}
+
+.heartbreak-text{
+    max-width:750px;
+    margin:auto;
+    color:#b9aab2;
+    line-height:2;
+}
+
+/* =========================
+   SHAYARI
+========================= */
+
+.shayari{
+    background:linear-gradient(180deg,#0a050b,#12060d,#08040a);
+}
+
+.shayari-card{
+    max-width:850px;
+    margin:auto;
+    padding:80px 50px;
+    text-align:center;
+    border-radius:30px;
+    background:rgba(255,255,255,.025);
+    border:1px solid rgba(255,100,140,.12);
+    box-shadow:0 30px 100px rgba(0,0,0,.5);
+}
+
+.shayari-line{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(25px,4vw,40px);
+    line-height:1.7;
+    color:#f1dfe5;
+    margin:10px 0;
+}
+
+.shayari-line span{
+    color:#ff7298;
+}
+
+/* =========================
+   FIVE YEARS
+========================= */
+
+.five-years{
+    text-align:center;
+}
+
+.number-five{
+    font-family:'Great Vibes',cursive;
+    font-size:180px;
+    color:#ff4e7e;
+    text-shadow:
+        0 0 20px rgba(255,60,110,.5),
+        0 0 80px rgba(255,60,110,.2);
+}
+
+.five-text{
+    font-family:'Cormorant Garamond',serif;
+    font-size:40px;
+    color:#ddd;
+}
+
+/* =========================
+   LETTER
+========================= */
+
+.letter{
+    background:#0b0509;
+}
+
+.letter-paper{
+    max-width:800px;
+    margin:auto;
+    padding:70px 60px;
+    background:
+        linear-gradient(135deg,rgba(255,255,255,.04),rgba(255,255,255,.015));
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:5px;
+    box-shadow:0 40px 100px rgba(0,0,0,.5);
+}
+
+.letter-paper h2{
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    color:#ff7298;
+    margin-bottom:30px;
+}
+
+.letter-paper p{
+    color:#c9bbc2;
+    line-height:2.1;
+    margin-bottom:22px;
+}
+
+.signature{
+    font-family:'Great Vibes',cursive;
+    font-size:45px;
+    color:#fff;
+    text-align:right;
+    margin-top:40px;
+}
+
+/* =========================
+   PROPOSAL
+========================= */
+
+.proposal{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+        radial-gradient(circle at center,rgba(255,37,92,.18),transparent 50%),
+        #08040a;
+}
+
+.proposal-content{
+    max-width:850px;
+}
+
+.proposal h2{
+    font-family:'Great Vibes',cursive;
+    font-size:clamp(65px,10vw,120px);
+    color:#fff;
+    margin-bottom:20px;
+}
+
+.proposal-question{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(30px,5vw,55px);
+    color:#f2dce4;
+    line-height:1.3;
+}
+
+.proposal-sub{
+    margin:30px auto;
+    max-width:650px;
+    color:#ad9da6;
+    line-height:1.9;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:45px;
+}
+
+.btn{
+    padding:18px 45px;
+    border-radius:50px;
+    border:1px solid rgba(255,255,255,.2);
+    background:transparent;
+    color:white;
+    font-family:'Poppins',sans-serif;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.yes-btn{
+    background:linear-gradient(135deg,#ff376d,#ff668f);
+    border:none;
+    box-shadow:0 10px 40px rgba(255,45,100,.3);
+}
+
+.yes-btn:hover{
+    transform:translateY(-5px) scale(1.03);
+    box-shadow:0 15px 50px rgba(255,45,100,.5);
+}
+
+.time-btn:hover{
+    background:rgba(255,255,255,.08);
+}
+
+/* =========================
+   FINAL
+========================= */
+
+#response{
+    display:none;
+    margin-top:50px;
+    animation:heroAppear 1s ease;
+}
+
+#response h3{
+    font-family:'Great Vibes',cursive;
+    font-size:70px;
+    color:#ff7198;
+}
+
+#response p{
+    color:#c8b9c0;
+    margin-top:15px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    padding:50px 20px;
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,.05);
+    color:#70646b;
+    font-size:12px;
+}
+
+footer span{
+    color:#ff638b;
+}
+
+/* =========================
+   CONFETTI
+========================= */
+
+.confetti{
+    position:fixed;
+    width:10px;
+    height:10px;
+    top:-20px;
+    z-index:9999;
+    animation:confettiFall 4s linear forwards;
+}
+
+@keyframes confettiFall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:700px){
+
+    section{
+        padding:85px 18px;
+    }
+
+    .memory-card{
+        padding:35px 25px;
+    }
+
+    .dress-memory{
+        grid-template-columns:1fr;
+    }
+
+    .fake-photo{
+        min-height:350px;
+    }
+
+    .timeline::before{
+        left:15px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even),
+    .timeline-item:nth-child(odd){
+        width:100%;
+        left:0;
+        text-align:left;
+        padding:30px 20px 30px 50px;
+    }
+
+    .timeline-item:nth-child(odd) .timeline-dot,
+    .timeline-item:nth-child(even) .timeline-dot{
+        left:8px;
+        right:auto;
+    }
+
+    .letter-paper{
+        padding:40px 25px;
+    }
+
+    .number-five{
+        font-size:130px;
+    }
+
+    .shayari-card{
+        padding:50px 25px;
+    }
+
+    .pen{
+        width:220px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     LOADER
+========================= -->
+
+<div id="loader">
+    <div class="loader-heart">❤️</div>
+    <div class="loader-text">For Samreen...</div>
+</div>
+
+<!-- BACKGROUND -->
+<div class="background-glow glow1"></div>
+<div class="background-glow glow2"></div>
+<div id="particles"></div>
+
+<!-- MUSIC BUTTON -->
+<button class="music-btn" onclick="toggleMusic()" id="musicBtn">🎵</button>
+
+<!-- OPTIONAL MUSIC
+     Put a music file named "song.mp3"
+     in the same folder as this HTML file.
+-->
+<audio id="music" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            A story that never really left my heart
+        </div>
+
+        <h1>Samreen</h1>
+
+        <h2>This website is not a proposal...</h2>
+
+        <p class="hero-description">
+            It's a collection of memories, feelings, moments,
+            tears, smiles and five years of a heart that never
+            completely learned how to forget.
+        </p>
+
+        <a href="#begin" class="scroll-btn">
+            Start Our Story ↓
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     BEGIN
+========================= -->
+
+<section id="begin" class="first-sight">
+
+    <div class="container">
+
+        <div class="section-label">Chapter One</div>
+
+        <h2 class="section-title">
+            The First Time I Saw You
+        </h2>
+
+        <p class="section-text">
+            Some people enter your life quietly.
+            Some people enter your memory before you even
+            understand why.
+        </p>
+
+        <div class="memory-card">
+
+            <p>
+                It was during the <span class="highlight">summer holidays of Grade 9</span>.
+                You came to my home.
+                And honestly, I don't know what happened to me
+                in that moment.
+                <br><br>
+
+                I saw your <span class="highlight">beautiful eyes</span>.
+                I saw your beautiful hair.
+                You were wearing that
+                <span class="highlight">red dress</span>,
+                with your brown hairband,
+                your white and pink pearl bracelet,
+                and your black sandals.
+                <br><br>
+
+                Maybe for you it was just another day.
+                But for me...
+                somehow, that ordinary day became
+                one of the most unforgettable days of my life.
+                <br><br>
+
+                You left.
+                But something inside me stayed there with you.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     RED DRESS MEMORY
+========================= -->
+
+<section>
+
+    <div class="container">
+
+        <div class="dress-memory">
+
+            <div class="fake-photo">
+                <div class="photo-caption">
+                    The red dress.<br>
+                    The beautiful eyes.<br>
+                    The moment.
+                </div>
+            </div>
+
+            <div class="dress-text">
+
+                <div class="section-label" style="text-align:left;">
+                    One Moment
+                </div>
+
+                <h3>
+                    I still remember.
+                </h3>
+
+                <p>
+                    I don't remember every single thing that
+                    happened that summer.
+                </p>
+
+                <p>
+                    But somehow my mind kept the smallest
+                    details about you.
+                </p>
+
+                <p>
+                    Your eyes.
+                    Your hair.
+                    Your bracelet.
+                    Your dress.
+                    Even the way you looked that day.
+                </p>
+
+                <p>
+                    That's how I knew that this wasn't
+                    just another memory.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TIMELINE
+========================= -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-label">Our Timeline</div>
+
+        <h2 class="section-title">
+            The Little Moments
+        </h2>
+
+        <p class="section-text">
+            A few moments from a story that meant more to me
+            than I ever knew how to explain.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-year">GRADE 9</div>
+
+                <h3>The First Meeting</h3>
+
+                <p>
+                    You came to my home during summer holidays.
+                    I saw you and something changed inside me.
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-year">GRADE 10</div>
+
+                <h3>The Call</h3>
+
+                <p>
+                    I was writing my assessment while talking
+                    to you on call.
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-year">THAT MOMENT</div>
+
+                <h3>Your Proposal</h3>
+
+                <p>
+                    You suddenly proposed to me.
+                    I accepted without needing another word.
+                    Just an eye emoji, a heart emoji,
+                    and one letter...
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-year">MY ANSWER</div>
+
+                <h3>U ❤️</h3>
+
+                <p>
+                    Somehow those three little things said
+                    everything I couldn't say.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PEN MEMORY
+========================= -->
+
+<section class="pen-section">
+
+    <div class="container">
+
+        <div class="section-label">The Hostel Days</div>
+
+        <h2 class="section-title">
+            Even Without A Phone...
+        </h2>
+
+        <p class="section-text">
+            I didn't have a phone with me.
+            But somehow you were still everywhere.
+        </p>
+
+        <div class="pen">
+        </div>
+
+        <div class="pen-name">
+            Sam
+        </div>
+
+        <p class="section-text" style="margin-top:25px;">
+            I used to buy a new pen just to test it...
+            and somehow your name ended up on the page.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     HOSTEL
+========================= -->
+
+<section class="hostel">
+
+    <div class="container">
+
+        <div class="hostel-box">
+
+            <div style="font-size:50px;">🌙</div>
+
+            <div class="big">
+                Every day.<br>
+                Every hour.<br>
+                Every minute.<br>
+                Every second.
+            </div>
+
+            <p>
+                Hostel life was supposed to make me focus
+                on education.
+                But there were nights when my thoughts
+                somehow found their way back to you.
+                <br><br>
+
+                Sometimes I looked at your picture,
+                but my mind would remind me that you were far away.
+                My eyes would fill with tears until I couldn't
+                even see the picture clearly.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FIGHT
+========================= -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-label">How Much It Meant</div>
+
+        <h2 class="section-title">
+            I Fought For What I Felt
+        </h2>
+
+        <p class="section-text">
+
+            There were arguments.
+            With my brother.
+            With Abbu.
+            With my best friend Rahil.
+            <br><br>
+
+            Not because I wanted to hurt anyone,
+            but because at that age I believed that
+            holding onto you meant holding onto
+            something precious.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     HOME / BIKE
+========================= -->
+
+<section class="bike">
+
+    <div class="container">
+
+        <div class="section-label">The Day I Came Home</div>
+
+        <h2 class="section-title">
+            Finally...
+        </h2>
+
+        <p class="section-text">
+
+            After the hostel,
+            I finally came home.
+
+            And then came the moment
+            I had waited for.
+
+        </p>
+
+        <div class="bike-icon">
+            🏍️
+        </div>
+
+        <div class="memory-quote">
+
+            "We went out on the bike.
+            We laughed.
+            We enjoyed ourselves.
+            And we took our first selfie."
+
+        </div>
+
+        <p class="section-text" style="margin-top:40px;">
+
+            Maybe it wasn't a movie scene.
+            Maybe nobody else would understand
+            why that day meant so much.
+
+            But I will always remember it.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FIRST SELFIE
+========================= -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-label">A Picture</div>
+
+        <h2 class="section-title">
+            Our First Selfie
+        </h2>
+
+        <div class="fake-photo"
+             style="max-width:650px;min-height:400px;margin:auto;">
+
+            <div class="photo-caption">
+                Put your first selfie here ❤️
+            </div>
+
+        </div>
+
+        <p class="section-text" style="margin-top:30px;">
+
+            Replace this box with your actual first selfie.
+            <br>
+            You can put an image here later.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     HEARTBREAK
+========================= -->
+
+<section class="heartbreak">
+
+    <div class="container">
+
+        <div class="section-label">The Hardest Chapter</div>
+
+        <h2 class="section-title">
+            Then One Day...
+        </h2>
+
+        <div class="broken-heart">
+            💔
+        </div>
+
+        <div class="heartbreak-text">
+
+            <p>
+                One message changed everything.
+            </p>
+
+            <br>
+
+            <p>
+                "Let's just be friends."
+            </p>
+
+            <br>
+
+            <p>
+                I don't blame you for saying it.
+                Maybe your feelings had changed.
+                Maybe life had changed.
+                Maybe we had simply grown in different directions.
+            </p>
+
+            <br>
+
+            <p>
+                But I won't lie...
+                hearing those words hurt me more
+                than I knew how to handle.
+            </p>
+
+            <br>
+
+            <p>
+                My heart felt like it suddenly had
+                nowhere to go.
+                My tears came without permission.
+                I felt lost.
+            </p>
+
+            <br>
+
+            <p>
+                And somehow that pain followed me
+                into my studies too.
+                I failed my first assessment exam
+                because my mind couldn't stop
+                going back to you.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SHAYARI
+========================= -->
+
+<section class="shayari">
+
+    <div class="container">
+
+        <div class="section-label">
+            Dil Ki Baat
+        </div>
+
+        <h2 class="section-title">
+            Ek Choti Si Shayari
+        </h2>
+
+        <div class="shayari-card">
+
+            <div class="shayari-line">
+                "Tum door ho kar bhi mere paas si lagti ho,"
+            </div>
+
+            <div class="shayari-line">
+                "Tumhari yaad har pal mere saath si chalti ho."
+            </div>
+
+            <div class="shayari-line">
+                "Waqt guzarta gaya, saal badalte gaye,"
+            </div>
+
+            <div class="shayari-line">
+                "Magar dil ke kisi kone mein
+                <span>tum wahi ki wahi</span> rehti ho."
+            </div>
+
+            <br>
+
+            <div class="shayari-line">
+                "Mohabbat ka matlab paana hi nahi hota,"
+            </div>
+
+            <div class="shayari-line">
+                "Kabhi kisi ko dil se chahna bhi mohabbat hoti hai."
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FIVE YEARS
+========================= -->
+
+<section class="five-years">
+
+    <div class="container">
+
+        <div class="section-label">Time Passed</div>
+
+        <div class="number-five">
+            5
+        </div>
+
+        <div class="five-text">
+            years later...
+        </div>
+
+        <p class="section-text" style="margin-top:35px;">
+
+            Five years is a long time.
+            <br><br>
+
+            People change.
+            Memories fade.
+            Life moves forward.
+            <br><br>
+
+            But there are some people
+            who remain quietly important
+            even when life takes you
+            in completely different directions.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LETTER
+========================= -->
+
+<section class="letter">
+
+    <div class="container">
+
+        <div class="letter-paper">
+
+            <h2>
+                Dear Samreen...
+            </h2>
+
+            <p>
+                I don't know if you expected a website like this.
+                Honestly, I don't even know if I expected
+                myself to make one.
+            </p>
+
+            <p>
+                I just wanted to put into words
+                something I never knew how to say properly.
+            </p>
+
+            <p>
+                You were a beautiful chapter of my life.
+                From that red dress in Grade 9,
+                to our calls,
+                to your proposal,
+                to the hostel days,
+                to the bike ride,
+                to our first selfie...
+                I remember more than I probably should.
+            </p>
+
+            <p>
+                I remember the good moments.
+                I remember the painful ones too.
+            </p>
+
+            <p>
+                And after all these years,
+                I realized something:
+                I don't want to remember our story only
+                because it ended.
+            </p>
+
+            <p>
+                I want to remember it because
+                for a while,
+                two people genuinely meant something
+                to each other.
+            </p>
+
+            <p>
+                So this isn't me asking you
+                to forget the past.
+            </p>
+
+            <p>
+                It isn't me asking you
+                to feel something you don't feel.
+            </p>
+
+            <p>
+                And it isn't meant to put pressure on you.
+            </p>
+
+            <p>
+                It's simply me saying:
+                <br><br>
+
+                <strong>
+                You mattered to me.
+                You still matter to me.
+                And if there is even a small part of you
+                that wonders what could happen
+                if we tried again...
+                I'd like to find out.
+                </strong>
+            </p>
+
+            <p>
+                But whatever your answer is,
+                I will respect it.
+            </p>
+
+            <p>
+                Thank you for being one of the most
+                unforgettable chapters of my life.
+            </p>
+
+            <div class="signature">
+                — From someone who never forgot ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FINAL PROPOSAL
+========================= -->
+
+<section class="proposal">
+
+    <div class="proposal-content">
+
+        <div class="section-label">
+            One Last Question
+        </div>
+
+        <h2>
+            Samreen...
+        </h2>
+
+        <div class="proposal-question">
+
+            Would you give<br>
+            <span style="color:#ff7198;">
+                us
+            </span>
+            another chance?
+
+        </div>
+
+        <p class="proposal-sub">
+
+            No pressure.
+            No forced answer.
+            Just one honest question
+            from one heart to another.
+
+        </p>
+
+        <div class="buttons">
+
+            <button class="btn yes-btn" onclick="sayYes()">
+                ❤️ Yes, let's try
+            </button>
+
+            <button class="btn time-btn" onclick="needTime()">
+                🌙 I need some time
+            </button>
+
+        </div>
+
+        <div id="response">
+
+            <h3 id="responseTitle"></h3>
+
+            <p id="responseText"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    Made with memories, honesty and a lot of ❤️
+
+    <br><br>
+
+    <span>For Samreen.</span>
+
+</footer>
+
+
+<script>
+
+/* =========================
+   LOADER
+========================= */
+
+window.addEventListener("load", function(){
+
+    setTimeout(function(){
+
+        document.getElementById("loader").style.opacity="0";
+
+        setTimeout(function(){
+            document.getElementById("loader").style.display="none";
+        },1000);
+
+    },1500);
+
+});
+
+
+/* =========================
+   FLOATING PARTICLES
+========================= */
+
+const particleContainer =
+    document.getElementById("particles");
+
+const symbols = ["♥","♡","✦","•"];
+
+for(let i=0;i<35;i++){
+
+    const particle =
+        document.createElement("div");
+
+    particle.className="particle";
+
+    particle.innerHTML =
+        symbols[Math.floor(Math.random()*symbols.length)];
+
+    particle.style.left =
+        Math.random()*100+"%";
+
+    particle.style.fontSize =
+        (8+Math.random()*15)+"px";
+
+    particle.style.animationDuration =
+        (8+Math.random()*15)+"s";
+
+    particle.style.animationDelay =
+        (-Math.random()*15)+"s";
+
+    particleContainer.appendChild(particle);
+}
+
+
+/* =========================
+   MUSIC
+========================= */
+
+let musicPlaying=false;
+
+function toggleMusic(){
+
+    const music =
+        document.getElementById("music");
+
+    const button =
+        document.getElementById("musicBtn");
+
+    if(!musicPlaying){
+
+        music.play().then(function(){
+
+            musicPlaying=true;
+            button.innerHTML="🔊";
+
+        }).catch(function(){
+
+            alert(
+                "Put a file named song.mp3 in the same folder as this HTML file."
+            );
+
+        });
+
+    }else{
+
+        music.pause();
+
+        musicPlaying=false;
+
+        button.innerHTML="🎵";
+    }
+}
+
+
+/* =========================
+   YES BUTTON
+========================= */
+
+function sayYes(){
+
+    const response =
+        document.getElementById("response");
+
+    const title =
+        document.getElementById("responseTitle");
+
+    const text =
+        document.getElementById("responseText");
+
+    title.innerHTML="You said yes. ❤️";
+
+    text.innerHTML=
+        "Then maybe our story deserves a new chapter. " +
+        "No promises about where it goes — just two people " +
+        "choosing to see what happens next.";
+
+    response.style.display="block";
+
+    createConfetti();
+
+    for(let i=0;i<80;i++){
+
+        setTimeout(function(){
+
+            createHeart();
+
+        },i*40);
+
+    }
+
+    window.scrollTo({
+        top:document.body.scrollHeight,
+        behavior:"smooth"
+    });
+}
+
+
+/* =========================
+   NEED TIME
+========================= */
+
+function needTime(){
+
+    const response =
+        document.getElementById("response");
+
+    const title =
+        document.getElementById("responseTitle");
+
+    const text =
+        document.getElementById("responseText");
+
+    title.innerHTML="Take your time. 🌙";
+
+    text.innerHTML=
+        "There is no pressure. Some answers deserve time. " +
+        "Whatever you decide, thank you for reading our story.";
+
+    response.style.display="block";
+
+    response.scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+}
+
+
+/* =========================
+   CONFETTI
+========================= */
+
+function createConfetti(){
+
+    const colors=[
+        "#ff376d",
+        "#ff7198",
+        "#ffd166",
+        "#ffffff",
+        "#c77dff"
+    ];
+
+    for(let i=0;i<100;i++){
+
+        const piece =
+            document.createElement("div");
+
+        piece.className="confetti";
+
+        piece.style.left =
+            Math.random()*100+"%";
+
+        piece.style.background =
+            colors[Math.floor(Math.random()*colors.length)];
+
+        piece.style.width =
+            (5+Math.random()*8)+"px";
+
+        piece.style.height =
+            (5+Math.random()*12)+"px";
+
+        piece.style.animationDuration =
+            (2+Math.random()*3)+"s";
+
+        piece.style.animationDelay =
+            Math.random()*1+"s";
+
+        document.body.appendChild(piece);
+
+        setTimeout(function(){
+            piece.remove();
+        },6000);
+    }
+}
+
+
+/* =========================
+   HEART BURST
+========================= */
+
+function createHeart(){
+
+    const heart =
+        document.createElement("div");
+
+    heart.innerHTML="❤️";
+
+    heart.style.position="fixed";
+    heart.style.left=Math.random()*100+"%";
+    heart.style.bottom="-30px";
+    heart.style.fontSize=(15+Math.random()*30)+"px";
+    heart.style.zIndex="10000";
+    heart.style.pointerEvents="none";
+    heart.style.transition=
+        "transform 3s linear, opacity 3s linear";
+
+    document.body.appendChild(heart);
+
+    setTimeout(function(){
+
+        heart.style.transform=
+            "translateY(-110vh) rotate("+
+            (Math.random()*360)+
+            "deg)";
+
+        heart.style.opacity="0";
+
+    },50);
+
+    setTimeout(function(){
+        heart.remove();
+    },3500);
+}
+
+
+/* =========================
+   KONAMI-STYLE SECRET
+========================= */
+
+let secret="";
+
+document.addEventListener("keydown",function(e){
+
+    secret+=e.key.toLowerCase();
+
+    if(secret.length>20){
+        secret=secret.slice(-20);
+    }
+
+    if(secret.includes("samreen")){
+
+        document.body.style.transition="1s";
+
+        document.body.style.background=
+            "linear-gradient(135deg,#16000b,#350015)";
+
+        for(let i=0;i<30;i++){
+            setTimeout(createHeart,i*100);
+        }
+
+        secret="";
+    }
+});
+
+</script>
+
+</body>
+</html>
